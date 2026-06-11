@@ -1,0 +1,25 @@
+.body{
+    background-color: #f5f7fa;
+}
+.hero{
+    background: linear-gradient(red , purple);
+    color: #fff;
+    text-align: center;
+    padding: 60px 0;
+}
+.hero img{
+    border: 5px solid black;
+}
+
+.skill-box{
+    background-color: rgb(18, 228, 140);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+.skill-box:hover{
+    background-color: yellow;
+    color: red;
+
+} 
